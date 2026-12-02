@@ -1,0 +1,9 @@
+{
+  "name": "stasura",
+  "description": "Our PR loop, link block, mockup-first flow, English-only check and design QA",
+  "version": "0.1.0",
+  "author": {
+    "name": "Stasura Studio"
+  },
+  "license": "MIT"
+}
